@@ -43,7 +43,7 @@ project-root/
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/multilingual-ai-assistant.git
+git clone https://github.com/coding-aspirant/MultilingualAIAssistant
 cd multilingual-ai-assistant
 ```
 
